@@ -1,0 +1,22 @@
+<!--
+    SPDX-License-Identifier: GPL-3.0-only
+    Thorne Keyboard launcher icon foreground.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="4320"
+    android:viewportHeight="4320">
+  <!-- "T" crossbar -->
+  <path
+      android:pathData="M1100,1100 L3220,1100 A80,80 0 0 1 3300,1180 L3300,1530 A80,80 0 0 1 3220,1610 L1100,1610 A80,80 0 0 1 1020,1530 L1020,1180 A80,80 0 0 1 1100,1100 Z"
+      android:fillColor="#ECEFF1"/>
+  <!-- "T" stem -->
+  <path
+      android:pathData="M1985,1610 L2415,1610 L2415,3140 A80,80 0 0 1 2335,3220 L2065,3220 A80,80 0 0 1 1985,3140 Z"
+      android:fillColor="#ECEFF1"/>
+  <!-- accent: keypress mark -->
+  <path
+      android:pathData="M2660,2840 L3140,2840 A70,70 0 0 1 3210,2910 L3210,3150 A70,70 0 0 1 3140,3220 L2660,3220 A70,70 0 0 1 2590,3150 L2590,2910 A70,70 0 0 1 2660,2840 Z"
+      android:fillColor="#2F86EF"/>
+</vector>

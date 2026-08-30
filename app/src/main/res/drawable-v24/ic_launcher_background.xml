@@ -1,0 +1,21 @@
+<!--
+    SPDX-License-Identifier: GPL-3.0-only
+    Thorne Keyboard launcher icon background — dark slate.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="4320"
+    android:viewportHeight="4320">
+  <path android:pathData="M0,0L4320,0L4320,4320L0,4320Z">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:type="linear"
+          android:startX="0" android:startY="0"
+          android:endX="4320" android:endY="4320"
+          android:startColor="#2E3C44"
+          android:endColor="#131A1E"/>
+    </aapt:attr>
+  </path>
+</vector>

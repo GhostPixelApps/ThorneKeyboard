@@ -1,0 +1,13 @@
+<!--
+    Copyright (C) 2026 Thorne Keyboard
+    SPDX-License-Identifier: GPL-3.0-only
+    Clipboard with clasp. Narrower body and lighter rules than the first pass.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+  <path android:fillColor="#FFFFFF"
+      android:pathData="M15.3,3.6h-1.6a1.8,1.8 0 0 0 -3.4,0H8.7a1.7,1.7 0 0 0 -1.7,1.7v13.4a1.7,1.7 0 0 0 1.7,1.7h6.6a1.7,1.7 0 0 0 1.7,-1.7V5.3a1.7,1.7 0 0 0 -1.7,-1.7zM12,3.1a0.8,0.8 0 1 1 0,1.6a0.8,0.8 0 0 1 0,-1.6zM15.6,18.7a0.3,0.3 0 0 1 -0.3,0.3H8.7a0.3,0.3 0 0 1 -0.3,-0.3V5.3a0.3,0.3 0 0 1 0.3,-0.3h0.7v1.9h5.2V5h0.7a0.3,0.3 0 0 1 0.3,0.3z"/>
+  <path android:fillColor="#FFFFFF"
+      android:pathData="M9.8,9.6h4.4v1.1H9.8zM9.8,12.2h4.4v1.1H9.8zM9.8,14.8h2.9v1.1H9.8z"/>
+</vector>

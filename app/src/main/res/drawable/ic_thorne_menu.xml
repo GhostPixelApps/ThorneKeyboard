@@ -1,0 +1,12 @@
+<!--
+    Copyright (C) 2026 Thorne Keyboard
+    SPDX-License-Identifier: GPL-3.0-only
+    Three rules, matching the BlackBerry suggestion bar's menu mark: wide, with the outer
+    rules near the edges of the glyph box so it reads as tall as it is wide.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+  <path android:fillColor="#FFFFFF"
+      android:pathData="M2,4.0h20v2.3H2zM2,10.85h20v2.3H2zM2,17.7h20v2.3H2z"/>
+</vector>

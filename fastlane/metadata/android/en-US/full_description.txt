@@ -1,0 +1,29 @@
+Thorne Keyboard is a fast, private keyboard for people who type a lot.
+
+It works fully offline. The app holds no internet permission at all, so nothing you type can leave your device.
+
+It can optionally read your contacts so names you use are suggested as you type. That is a permission you grant or refuse, the names never leave the device, and the keyboard works without it.
+
+<b>Flick to select</b>
+Word predictions appear above the keys as you type. Flick up on a key to accept the word sitting above it, without moving your thumb to a suggestion bar.
+
+<b>Gestures</b>
+<ul>
+  <li>Swipe left across the keys to delete the last word</li>
+  <li>Swipe down to reach the symbol layer</li>
+  <li>Slide along the spacebar to move the cursor</li>
+</ul>
+
+<b>Autocorrect that reads your pace</b>
+Correction becomes more willing the faster you type, on the reasoning that quick typing produces slips. When you slow down and type deliberately, it holds back and stays out of your way.
+
+<b>Built for physical keyboards</b>
+Attach a hardware keyboard and the on-screen board collapses to a slim suggestion bar. Predictions keep working as you type on the physical keys, and a menu button switches the bar back to the toolbar.
+
+<b>Considered design</b>
+A flat, dark keyboard with square keys and clear separators. Distinct sounds for keys, space, enter and each gesture.
+
+<b>Open source</b>
+Thorne Keyboard is free software under the GNU General Public License v3.0. It is a derivative of HeliBoard, which descends from OpenBoard and the AOSP keyboard. Full source, including a record of every change made relative to upstream, is at:
+
+https://github.com/GhostPixelApps/ThorneKeyboard

@@ -1,0 +1,8 @@
+First alpha release.
+
+- Flick up on a key to accept the word shown above it
+- Swipe left to delete a word, swipe down for symbols
+- Autocorrect that grows more willing the faster you type
+- Suggestion bar keeps working with a physical keyboard attached
+- Distinct sounds for keys, space, enter and each gesture
+- Fully offline: no internet permission
